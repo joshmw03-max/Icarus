@@ -1,0 +1,38 @@
+BASE CHEST CRAFTING 1.2.0
+As bancadas, a fabricação à mão e os reparos do Icarus usam os materiais guardados nos baús por perto.
+Testado com o Icarus 3.1.2.161811 e o UE4SS 4.0.0.
+
+INSTALAR
+1. Na Steam, clique com o botão direito em ICARUS > Gerenciar > Explorar arquivos locais e abra Icarus\Binaries\Win64.
+2. Baixe o UE4SS_v4.0.0.zip em https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0 e extraia ali.
+   Devem aparecer o dwmapi.dll e a pasta "ue4ss" ao lado do Icarus-Win64-Shipping.exe.
+3. Extraia este mod na mesma pasta. Ele adiciona ue4ss\Mods\BaseChestCrafting.
+
+USAR
+Abra uma bancada, ou a sua própria tela de fabricação, e fabrique normalmente. Não há tecla para apertar.
+A mochila é usada primeiro, depois os baús, começando pelo mais próximo.
+O reparo funciona do mesmo jeito: repare o item normalmente, com o material em um baú perto de você. O resto que o jogo
+pede, como bancada ou energia, continua valendo.
+Abra o settings.txt na pasta do mod para mudar o alcance (50 metros), deixar as geladeiras de fora ou desligar o reparo.
+
+MULTIJOGADOR
+Instale o UE4SS e o mod no servidor (ou no PC de quem hospeda) e no PC de cada jogador que quiser usar.
+No servidor dedicado a pasta é Icarus\Binaries\Win64, ao lado do IcarusServer-Win64-Shipping.exe. Reinicie o servidor.
+Todos seguem o settings.txt do servidor. Quem não tem o mod joga normalmente, só que sem os baús.
+Em um servidor sem o mod, os baús não são usados. Logo depois de entrar, pode levar uns 10 segundos para funcionar.
+O jogo só envia a cada jogador os baús a até uns 150 metros, então não adianta usar um alcance maior.
+Para reparar com os baús, o servidor também precisa da versão 1.2.0 ou mais nova.
+A fabricação foi testada em um servidor dedicado com um jogador. O reparo lá só foi testado em simulação. Pedidos de dois jogadores ao mesmo tempo só foram testados em simulação.
+
+DESINSTALAR
+Feche o jogo e apague ue4ss\Mods\BaseChestCrafting. Nada fica gravado no seu save.
+
+BOM SABER
+- Não use junto com outro mod que fabrique a partir dos baús: o mesmo baú poderia contar duas vezes.
+- Se um baú tem uma pilha acima do limite normal, pedidos grandes pulam esse baú, para nada se perder. Divida a pilha para usá-lo.
+- Depois de uma atualização do jogo, se o mod não servir mais, ele se desliga e avisa em ue4ss\UE4SS.log.
+- O mod não altera nenhum arquivo do jogo e não acessa a internet.
+
+AGRADECIMENTOS
+Dois mods de código aberto foram estudados para fazer este: NearbyCrafting, de Dogeio (MIT), e
+Icarus Vanilla+ Bench Fetch, de javidigani (Apache 2.0). O código daqui foi escrito à parte.

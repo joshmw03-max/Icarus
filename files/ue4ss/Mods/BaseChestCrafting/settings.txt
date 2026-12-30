@@ -1,0 +1,14 @@
+; Base Chest Crafting. Close the game, change, save and start it again.
+; Feche o jogo, mude, salve e abra de novo.
+
+; How far from the bench (or from you, when crafting by hand) a chest counts, in meters. From 1 to 500.
+; Ate quantos metros da bancada (ou de voce, no craft a mao) um bau conta.
+range_meters = 50
+
+; Also use fridges, ice boxes and freezers? yes or no
+; Usar tambem geladeiras, caixas de gelo e congeladores? yes (sim) ou no (nao)
+use_fridges = yes
+
+; Also use the chests around you to repair items? yes or no
+; Usar tambem os baus perto de voce para reparar itens? yes (sim) ou no (nao)
+use_for_repairs = yes
